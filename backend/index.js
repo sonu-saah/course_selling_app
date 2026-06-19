@@ -5,6 +5,7 @@ import mongoose from "mongoose";
  import fileUpload from "express-fileupload";
 
 import courseRoute from "./routes/course.route.js";
+import userRoute from "./routes/user.route.js";
 
 const app = express();
 dotenv.config();
@@ -31,6 +32,7 @@ try {
 
 // defining routes
 app.use("/api/v1/course", courseRoute);
+app.use("/api/v1/user", userRoute);
 
 
 
