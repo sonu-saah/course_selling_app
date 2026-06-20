@@ -1,6 +1,6 @@
 import express from "express";
 import {
-  //login,
+  login,
 //   logout,
 //   purchases,
   signup,
@@ -10,7 +10,7 @@ import {
 const router = express.Router();
 
 router.post("/signup", signup);
-// router.post("/login", login);
+ router.post("/login", login);
 // router.get("/logout", logout);
 // router.get("/purchases", userMiddleware, purchases);
 
